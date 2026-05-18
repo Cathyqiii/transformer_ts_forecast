@@ -1,0 +1,5 @@
+Metric,Value
+Normalized MAE,0.1461
+Normalized RMSE,0.192
+Real Oil Temp MAE (℃),1.2985
+Real Oil Temp RMSE (℃),1.7057
